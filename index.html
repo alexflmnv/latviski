@@ -319,11 +319,11 @@ function vReview(){
     else if(i>=q.length)card=`<div class="fc"><div class="lv">${q.length?'Готово на сегодня!':'Сегодня повторять нечего'}</div><p>Следующие карточки появятся по графику: слово возвращается через 1, 2, 4, 8, 16 и 32 дня.</p>${learned.length>=4?'<button class="btn" id="wq">Квиз по выученным словам</button>':''}</div>`;
     else{const w=WBY[q[i]];card=`<p class="sync">Карточка ${i+1} из ${q.length}</p><div class="fc"><div class="lv">${esc(w.lv)}</div><div class="tr" style="color:var(--mut)">${trs(w.lv)}</div><p>${sp(w.lv)}</p>${shown?`<div class="ru"><b>${esc(w.ru)}</b></div><p>${esc(w.ex)}<br><span style="color:var(--mut)">${esc(w.exr)}</span></p>`:''}</div>
       ${shown?`<div class="foot"><button class="btn g" id="no">Не помню</button><button class="btn" id="yes">Помню</button></div>`:`<button class="btn full" id="show">Показать перевод</button>`}`}
-    app.innerHTML=`<div class="wrap"><h2>Повторение</h2>${card}<h3>Мои слова (${learned.length})</h3><input class="search" id="ws" placeholder="Поиск по-латышски или по-русски" type="search"><div id="wl"></div><h3>Перенос прогресса</h3><p style="color:var(--mut);font-size:14px">Скопируйте код и вставьте его в этом же разделе на другом устройстве или в приложении на телефоне.</p><button class="btn g full" id="exp">Скопировать код прогресса</button><textarea id="imp" rows="4" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" style="width:100%;margin-top:10px;font:inherit;font-size:16px;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)" placeholder="Вставьте код сюда"></textarea><div class="foot" style="margin:8px 0"><button class="btn g" id="paste">Вставить</button><button class="btn" id="impb">Загрузить прогресс</button></div></div>`;
+    app.innerHTML=`<div class="wrap"><h2>Повторение</h2>${card}<h3>Мои слова (${learned.length})</h3><input class="search" id="ws" placeholder="Поиск по-латышски или по-русски" type="search"><div id="wl"></div><h3>Перенос прогресса</h3><p style="color:var(--mut);font-size:14px">Скопируйте код и вставьте его в этом же разделе на другом устройстве или в приложении на телефоне.</p><button class="btn g full" id="exp">Скопировать код прогресса</button><textarea id="imp" rows="4" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" style="width:100%;margin-top:10px;font:inherit;font-size:16px;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)" placeholder="Вставьте код сюда (начинается с lv2)"></textarea><div class="foot" style="margin:8px 0"><button class="btn g" id="paste">Вставить</button><button class="btn" id="impb">Загрузить прогресс</button></div></div>`;
     const wl=$('#wl'),ws=$('#ws');
-    $('#exp').onclick=async()=>{const c='LV1:'+btoa(unescape(encodeURIComponent(JSON.stringify(S))));const ta=$('#imp');ta.value=c;let ok=false;try{await navigator.clipboard.writeText(c);ok=true}catch(e){}if(!ok){try{ta.focus();ta.select();ta.setSelectionRange(0,c.length);ok=document.execCommand('copy')}catch(e){}}toast(ok?'Код скопирован ('+Object.keys(S.done).length+' уроков, '+Object.keys(S.cards).length+' слов)':'Код в поле ниже: нажмите на него → «Выбрать все» → «Скопировать»')};
+    $('#exp').onclick=async()=>{const c=enc2();const ta=$('#imp');ta.value=c;let ok=false;try{await navigator.clipboard.writeText(c);ok=true}catch(e){}if(!ok){try{ta.focus();ta.select();ta.setSelectionRange(0,c.length);ok=document.execCommand('copy')}catch(e){}}toast(ok?'Код скопирован':'Код в поле ниже: нажмите на него → «Выбрать все» → «Скопировать»')};
     $('#paste').onclick=async()=>{try{$('#imp').value=await navigator.clipboard.readText()}catch(e){toast('Вставьте вручную: нажмите на поле и выберите «Вставить»')}};
-    $('#impb').onclick=()=>{let x=null;try{const v=$('#imp').value.replace(/^[\s\S]*?LV1:/,'').replace(/[^A-Za-z0-9+/=]/g,'');x=JSON.parse(decodeURIComponent(escape(atob(v))))}catch(e){}if(!x||typeof x.done!=='object'){toast('Код не подходит: скопируйте его целиком, от «LV1:» до конца');return}S=Object.assign(blank(),x);S.upd=0;save();toast('Загружено: '+Object.keys(S.done).length+' уроков, '+Object.keys(S.cards).length+' слов');route()};
+    $('#impb').onclick=()=>{const x=dec($('#imp').value);if(!x){toast('Код не подходит: скопируйте его целиком, от «lv2» до конца');return}S=x;save();toast('Загружено: '+Object.keys(S.done).filter(k=>k[0]==='L').length+' уроков, '+Object.keys(S.cards).length+' слов');route()};
     const list=f=>{wl.innerHTML=learned.map(k=>WBY[k]).filter(w=>!f||(w.lv+' '+w.ru).toLowerCase().includes(f)).map(w=>`<div class="ph"><div class="t"><div class="lv">${esc(w.lv)}</div><div class="ru">${esc(w.ru)}</div></div>${sp(w.lv)}</div>`).join('')};
     list('');ws.oninput=()=>list(ws.value.trim().toLowerCase());
     $('#show')&&($('#show').onclick=()=>{shown=true;draw()});
@@ -332,6 +332,26 @@ function vReview(){
     $('#wq')&&($('#wq').onclick=()=>{const ws=shuf(learned).slice(0,12).map(k=>WBY[k]);const pool=learned.map(k=>WBY[k]);const qs=[qMatch(ws.slice(0,5)),...ws.slice(5,9).map(w=>qLv(w,pool)),...ws.slice(9,12).map(w=>qType(w))];quiz('Слова',qs,p=>{mark();save();return `<a class="btn" href="#today">На главную</a>`})});
   };
   draw();
+}
+// short progress code: lv2.<streak>.<lessons nxscore / twxscore>.b<box per word, _ = not learned>
+function enc2(){
+  const ls=Object.keys(S.done).map(k=>(k[0]==='T'?'t'+k.slice(1):k.slice(1))+'x'+S.done[k].s);
+  const bx=W.map(w=>{const c=S.cards[w.lv];return c?String(Math.min(c.b||0,5)):'_'}).join('').replace(/_+$/,'');
+  return ['lv2',streak(),...ls,'b'+bx].join('.');
+}
+function dec(raw){
+  const v=String(raw).toLowerCase().replace(/\s+/g,'');
+  if(v.includes('lv2.')){
+    const ps=v.slice(v.indexOf('lv2.')).split('.');if(ps.length<3)return null;
+    const x=blank(),t=today();const k=parseInt(ps[1])||0;for(let i=k-1;i>=0;i--)x.days.push(addDays(t,-i));
+    for(const p of ps.slice(2)){
+      if(p[0]==='b'){[...p.slice(1)].forEach((c,i)=>{if(W[i]&&/[0-5]/.test(c)){const b=+c;x.cards[W[i].lv]={b,due:b?addDays(t,[1,2,4,8,16,32][b]):t}}})}
+      else{const m=p.match(/^(t?)(\d+)x(\d+)$/);if(!m)return null;x.done[(m[1]?'T':'L')+m[2]]={s:+m[3],d:t}}
+    }
+    return Object.keys(x.done).length||Object.keys(x.cards).length?x:null;
+  }
+  try{const b=String(raw).replace(/^[\s\S]*?LV1:/,'').replace(/[^A-Za-z0-9+/=]/g,'');const x=JSON.parse(decodeURIComponent(escape(atob(b))));if(x&&typeof x.done==='object')return Object.assign(blank(),x)}catch(e){}
+  return null;
 }
 function mark(){const t=today();if(!S.days.includes(t))S.days.push(t)}
 
