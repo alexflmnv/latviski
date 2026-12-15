@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Латышский: A1 → A2</title>
+<meta name="claude:search" content="Мобильный курс латышского языка от A1 до A2 на 26 недель: ежедневные уроки с фразами и диалогами, грамматикой с упражнениями, 10 новыми словами с транскрипцией, коротким рассказом с переводом и тестом в стиле Duolingo. Карминово-белое оформление в цветах латвийского флага, карточки для интервального повторения слов и сохранение прогресса. Учебник, самоучитель, language learning app.">
+<meta name="theme-color" content="#9e3039">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Latviski">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap&subset=latin-ext,cyrillic" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151012);--ink:light-dark(#1e1517,#f3ebec);--car:light-dark(#9e3039,#c9474f);--tint:light-dark(#f8ecec,#2a1b1e);--mut:light-dark(#6e5f62,#b7a6a9);--line:light-dark(#ecdfe0,#35282b);--ok:light-dark(#2b7a43,#5cc27a);--okt:light-dark(#e6f4ea,#173222);--bad:light-dark(#c22b2b,#ff7070);--badt:light-dark(#fbe9e9,#3a1a1a);--acc:light-dark(#1d6a86,#63b6d4);--card:light-dark(#fff,#1d1618)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--acc)}
+h1,h2,h3{line-height:1.1;margin:0}
+h1{font-size:clamp(32px,8vw,48px);font-weight:800}
+h2{font-size:24px;font-weight:800;margin:28px 0 12px}
+h3{font-size:18px;font-weight:800;margin:20px 0 8px}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.top{background:var(--car);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 0 14px}
+.top .wrap{display:flex;align-items:center;gap:12px}
+.top b{font-weight:800;font-size:17px;flex:1}
+.top small{opacity:.85;font-size:13px}
+.flag{width:28px;height:18px;border-radius:3px;background:linear-gradient(#fff0 40%,#fff 40% 60%,#fff0 60%);outline:2px solid #fff;flex:none}
+nav.tab{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:20}
+nav.tab a{flex:1;text-align:center;padding:9px 4px 8px;text-decoration:none;color:var(--mut);font-size:13px;font-weight:600;min-height:56px;display:flex;flex-direction:column;align-items:center;gap:2px}
+nav.tab a.on{color:var(--car)}
+nav.tab svg{width:24px;height:24px}
+.hero{background:var(--car);color:#fff;padding:8px 0 34px}
+.hero .k{opacity:.85;font-size:15px;font-weight:600}
+.hero h1{margin:6px 0 6px}
+.hero p{margin:0 0 18px;font-size:17px;opacity:.95}
+.path{display:flex;gap:8px;margin:18px 0 22px;flex-wrap:wrap}
+.path a{width:44px;height:44px;border-radius:50%;border:2px solid #fff9;display:grid;place-items:center;color:#fff;text-decoration:none;font-weight:800}
+.path a.d{background:#fff;color:var(--car);border-color:#fff}
+.path a.c{outline:3px solid #fff;outline-offset:3px}
+.path a.t{border-radius:12px}
+.btn svg{width:22px;height:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:14px;border:0;background:var(--car);color:#fff;font-weight:800;font-size:17px;text-decoration:none}
+.btn.w{background:#fff;color:#9e3039}
+.btn.g{background:var(--tint);color:var(--ink)}
+.btn.full{width:100%}
+.btn:disabled{opacity:.4;cursor:default}
+.btn:focus-visible,.opt:focus-visible,.chip:focus-visible,a:focus-visible,.sp:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:-22px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center}
+.stat b{display:block;font-size:28px;font-weight:800;color:var(--car);line-height:1.1}
+.stat span{font-size:13px;color:var(--mut)}
+.list{display:grid;gap:8px}
+.row{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);background:var(--card)}
+.row .n{width:38px;height:38px;border-radius:50%;background:var(--tint);color:var(--car);display:grid;place-items:center;font-weight:800;flex:none}
+.row.d .n{background:var(--car);color:#fff}
+.row .m{flex:1}.row .m b{display:block}.row .m span{font-size:14px;color:var(--mut)}
+.row .s{font-size:13px;color:var(--mut);white-space:nowrap}
+.row.soon{opacity:.55}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:12px 0;scrollbar-width:none;position:sticky;top:0;background:var(--bg);z-index:5}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px;min-height:40px}
+.chip.on{background:var(--car);color:#fff;border-color:var(--car)}
+.chip.d::after{content:" ✓"}
+.lhead{padding:10px 0 2px;display:flex;align-items:center;gap:10px}
+.lhead a{font-size:28px;text-decoration:none;color:var(--ink);width:44px;height:44px;display:grid;place-items:center;flex:none}
+.lhead small{color:var(--mut);font-size:14px;display:block}
+.lhead h2{margin:0;font-size:24px}
+.ph{display:flex;align-items:flex-start;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ph .t{flex:1}.ph .lv{font-weight:800;font-size:18px}.ph .ru{color:var(--mut)}
+.sp{flex:none;width:40px;height:40px;border-radius:50%;border:0;background:var(--tint);color:var(--car);display:grid;place-items:center}
+.sp svg{width:20px;height:20px}
+.dl{display:grid;gap:10px}
+.bub{max-width:88%;padding:10px 14px;border-radius:18px;background:var(--tint)}
+.bub.r{justify-self:end;background:light-dark(#eaf3f7,#16272e)}
+.bub .who{font-size:12px;font-weight:800;color:var(--car)}
+.bub .r2{color:var(--mut);font-size:14px}
+.hide-ru .bub .r2{display:none}
+.bub .x{display:flex;gap:8px;align-items:flex-start}.bub .x .sp{width:32px;height:32px}
+.note{background:light-dark(#fff6e0,#2c2512);border-radius:14px;padding:12px 14px;margin:14px 0;font-size:15px}
+table.g{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}
+table.g td,table.g th{border:1px solid var(--line);padding:7px 9px;text-align:start;vertical-align:top}
+table.g th{background:var(--tint)}
+.ex{border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0}
+.ex .q{font-weight:700;margin-bottom:8px}
+.ex .o{display:flex;gap:8px;flex-wrap:wrap}
+.opt{border:2px solid var(--line);background:var(--card);border-radius:12px;padding:10px 16px;font-weight:600;min-height:46px;font-size:16px}
+.opt.sel{border-color:var(--acc);background:light-dark(#e8f3f7,#14262d)}
+.opt.ok{border-color:var(--ok);background:var(--okt)}
+.opt.bad{border-color:var(--bad);background:var(--badt)}
+.wc{border:1px solid var(--line);border-radius:16px;padding:14px;margin:10px 0;background:var(--card)}
+.wc .h{display:flex;align-items:center;gap:10px}
+.wc .lv{font-size:22px;font-weight:800;flex:1}
+.wc .tr{color:var(--mut);font-size:14px}
+.wc .ru{font-size:17px;margin:4px 0 8px}
+.wc .e{border-inline-start:3px solid var(--car);padding-inline-start:10px;font-size:15px}
+.wc .e i{display:block;color:var(--mut);font-style:normal}
+.wc .nt{font-size:14px;color:var(--mut);margin-top:6px}
+.st{font-size:19px;line-height:1.7}
+.st span.s{cursor:pointer;border-radius:6px}
+.st span.s:hover{background:var(--tint)}
+.st .rt[hidden]{display:none}
+.st .rt{display:block;font-size:15px;color:var(--mut);line-height:1.45;margin:2px 0 8px}
+.foot{display:flex;gap:10px;margin:24px 0}
+.foot .btn{flex:1}
+/* quiz */
+.qz{position:fixed;inset:0;background:var(--bg);z-index:30;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top)}
+.qz .bar{display:flex;align-items:center;gap:12px;padding:12px 16px}
+.qz .bar button{border:0;background:none;font-size:26px;width:44px;height:44px;color:var(--mut)}
+.qz .pg{flex:1;height:14px;border-radius:9px;background:var(--line);overflow:hidden}
+.qz .pg i{display:block;height:100%;background:var(--ok);border-radius:9px;transition:width .3s}
+.qz .body{flex:1;overflow-y:auto;padding:8px 16px 24px;max-width:640px;width:100%;margin:0 auto}
+.qz .kind{color:var(--mut);font-weight:700;font-size:14px}
+.qz .qq{font-size:24px;font-weight:800;margin:6px 0 18px;line-height:1.25}
+.qz .ops{display:grid;gap:10px}
+.qz .ops .opt{text-align:start;font-size:18px;padding:14px 16px}
+.ans{min-height:110px;border-bottom:2px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;padding:8px 0;margin-bottom:18px}
+.bank{display:flex;flex-wrap:wrap;gap:8px}
+.tok{border:2px solid var(--line);border-bottom-width:4px;background:var(--card);border-radius:12px;padding:8px 14px;font-weight:600;font-size:17px;min-height:46px}
+.tok.u{visibility:hidden}
+.mt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.mt .col{display:grid;gap:10px;align-content:start}
+.mt .opt{width:100%;min-height:56px}
+.mt .opt.done{opacity:.35;border-color:var(--ok)}
+.qz input{width:100%;font:inherit;font-size:18px;padding:14px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.kb{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.kb button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--tint);font-weight:700;font-size:17px}
+.qf{padding:16px 16px calc(16px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.qf.ok{background:var(--okt);border-color:transparent}.qf.bad{background:var(--badt);border-color:transparent}
+.qf .msg{max-width:640px;margin:0 auto 12px;font-weight:700}
+.qf.ok .msg{color:var(--ok)}.qf.bad .msg{color:var(--bad)}
+.qf .msg small{display:block;font-weight:600;color:var(--ink);font-size:16px}
+.qf .btn{display:flex;max-width:640px;margin:0 auto;width:100%}
+.qf.ok .btn{background:var(--ok)}.qf.bad .btn{background:var(--bad)}
+.res{text-align:center;padding:40px 16px}
+.res .big{font-size:72px;font-weight:800;color:var(--car);line-height:1}
+/* flashcards */
+.fc{border:1px solid var(--line);border-radius:20px;padding:28px 18px;text-align:center;background:var(--card);margin:12px 0}
+.fc .lv{font-size:32px;font-weight:800}
+.fc .ru{font-size:20px;margin-top:10px}
+.bars{display:grid;gap:8px;margin:12px 0}
+.bars div{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:10px;align-items:center;font-size:15px}
+.bars i{display:block;height:24px;border-radius:6px;background:var(--car);color:#fff;font-style:normal;font-size:13px;font-weight:700;padding:2px 8px;white-space:nowrap}
+.mon{margin:18px 0}
+.mon h3{display:flex;gap:8px;align-items:baseline}.mon h3 span{color:var(--mut);font-weight:600;font-size:15px}
+.wk{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.wk .n{width:40px;height:40px;border-radius:12px;background:var(--tint);color:var(--car);display:grid;place-items:center;font-weight:800}
+.wk.av .n{background:var(--car);color:#fff}
+.wk b{display:block}.wk span{display:block;font-size:14px;color:var(--mut)}
+.wk em{font-style:normal;font-size:13px;color:var(--acc);font-weight:700}
+ul.p{padding-inline-start:20px}ul.p li{margin:6px 0}
+.toast{position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:15px;z-index:40;max-width:90vw}
+.sync{font-size:13px;color:var(--mut);text-align:center;margin:28px 0 8px}
+input.search{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><span class="flag" aria-hidden="true"></span><b>Latviešu valoda</b><small>A1 → A2 за 26 недель</small></div></header>
+<main id="app"><div class="wrap"><p>Загружаю курс…</p></div></main>
+<nav class="tab">
+<a href="#today" data-r="today"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Сегодня</a>
+<a href="#plan" data-r="plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>План</a>
+<a href="#review" data-r="review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="6" width="14" height="15" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v12"/></svg>Повторение</a>
+</nav>
+<script src="data.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const app=$('#app');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const pad=n=>String(n).padStart(2,'0');
+const dstr=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const today=()=>dstr(new Date());
+const addDays=(s,n)=>{const [y,m,d]=s.split('-').map(Number);return dstr(new Date(y,m-1,d+n))};
+const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+const sp=t=>`<button class="sp" data-say="${esc(t)}" aria-label="Послушать">${SPK}</button>`;
+
+// words
+const W=[];L.forEach(l=>l.words.forEach(w=>W.push({lv:w[0],ru:w[1],ex:w[2],exr:w[3],nt:w[4],n:l.n})));
+const WBY={};W.forEach(w=>WBY[w.lv]=w);
+const first=lv=>lv.split(',')[0].trim();
+
+// transcription (approximate, Cyrillic)
+const SOFT={'ļ':'л','ņ':'н','ķ':'к','ģ':'г'};
+const SV={'a':'я','ā':'я:','u':'ю','ū':'ю:','e':'е','ē':'е:','o':'ё','i':'и','ī':'и:'};
+const BASE={a:'а','ā':'а:',b:'б',c:'ц','č':'ч',d:'д',e:'э','ē':'э:',f:'ф',g:'г',h:'х',i:'и','ī':'и:',j:'й',k:'к',l:'л',m:'м',n:'н',o:'о',p:'п',r:'р',s:'с','š':'ш',t:'т',u:'у','ū':'у:',v:'в',z:'з','ž':'ж'};
+const VOW='aāeēiīoouū';
+function tr(w){
+  w=w.toLowerCase();let o='',i=0;
+  while(i<w.length){
+    const c=w[i],n=w[i+1]||'';
+    if(c==='d'&&n==='ž'){o+='дж';i+=2;continue}
+    if(c==='d'&&n==='z'){o+='дз';i+=2;continue}
+    if(c==='i'&&n==='e'){o+='иэ';i+=2;continue}
+    if(c==='j'&&SV[n]){ if(n==='i'&&w[i+2]==='e'){o+='йиэ';i+=3;continue} o+=(n==='e'||n==='ē'||n==='o'||n==='i'||n==='ī')?'й'+BASE[n]:SV[n];i+=2;continue}
+    if(SOFT[c]){ if(n==='i'&&w[i+2]==='e'){o+=SOFT[c]+'иэ';i+=3;continue} if(SV[n]){o+=SOFT[c]+SV[n];i+=2;continue} o+=SOFT[c]+'ь';i++;continue}
+    if(c==='i'&&i>0&&VOW.includes(w[i-1])&&!VOW.includes(n)){o+='й';i++;continue}
+    o+=BASE[c]??c;i++;
+  }
+  return o;
+}
+const trs=lv=>'['+lv.split(',').map(x=>x.trim().split(' ').map(tr).join(' ')).join(', ')+']';
+
+// state
+const KEY='lv-a2-v1';
+const blank=()=>({v:1,done:{},cards:{},days:[],upd:0});
+let S=blank();
+try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(blank(),JSON.parse(r))}catch(e){}
+let ref=null,syncMsg='Прогресс хранится на этом телефоне. Перенести его можно во вкладке «Повторение».',wq=Promise.resolve(),wt=0;
+function save(){
+  S.upd=Date.now();
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  if(ref){clearTimeout(wt);wt=setTimeout(()=>{const snap=JSON.parse(JSON.stringify(S));wq=wq.then(()=>ref.set(snap)).then(()=>{syncMsg='Прогресс сохранён в вашем аккаунте Claude — виден на всех устройствах.';upSync()}).catch(()=>{syncMsg='Не удалось синхронизировать, прогресс сохранён на устройстве.';upSync()})},600)}
+}
+function upSync(){const e=$('#sync');if(e)e.textContent=syncMsg}
+(async()=>{
+  try{
+    if(!window.claude?.use)return;
+    const [u,d]=await Promise.all([claude.use('user'),claude.use('db')]);
+    if(!u||!d)return;
+    const id=await u.id();if(!id)return;
+    const r=d.doc('data/users/'+id+'/progress');
+    const snap=await r.get();
+    ref=r;
+    if(snap.exists){
+      const x=snap.data();
+      if((x.upd||0)>(S.upd||0)){S=Object.assign(blank(),JSON.parse(JSON.stringify(x)));try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}syncMsg='Прогресс загружен из аккаунта.';route()}
+      else if((S.upd||0)>(x.upd||0))save();
+      else syncMsg='Прогресс синхронизирован с аккаунтом.';
+    }else if(!snap.metadata?.fromCache&&S.upd)save();
+    else syncMsg='Прогресс будет сохраняться в вашем аккаунте.';
+    upSync();
+  }catch(e){}
+})();
+
+// speech
+let tts=null;try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{}}catch(e){}
+(async()=>{try{if(window.claude?.use)tts=await claude.use('tts')}catch(e){}})();
+function lvVoice(){try{return speechSynthesis.getVoices().find(v=>/^lv/i.test(v.lang))}catch(e){return null}}
+function devSay(t){const v=lvVoice();if(!v)return false;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.voice=v;u.lang=v.lang;u.rate=.85;speechSynthesis.speak(u);return true}catch(e){return false}}
+async function say(t){
+  if(devSay(t))return;
+  if(tts){try{await tts.speak(t,{language:'lv',rate:.85});return}catch(e){if(e&&e.code==='viewer_stopped')return}}
+  toast('На этом телефоне нет латышского голоса. На Android: Настройки → Синтез речи → Google → установить латышский.');
+}
+let tt=0;function toast(m){let e=$('.toast');if(!e){e=document.createElement('div');e.className='toast';document.body.append(e)}e.textContent=m;clearTimeout(tt);tt=setTimeout(()=>e.remove(),3200)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b){e.stopPropagation();say(b.dataset.say)}});
+
+// sequence of items
+const WKS=[...new Set(L.map(l=>l.w))];const ITEMS=[];WKS.forEach(w=>{L.filter(l=>l.w===w).forEach(l=>ITEMS.push({k:'L'+l.n,l}));ITEMS.push({k:'T'+w,w})});
+const nextItem=()=>ITEMS.find(i=>!S.done[i.k]);
+const href=i=>i.l?'#lesson-'+i.l.n:'#week-'+i.w+'-test';
+function streak(){const set=new Set(S.days);let d=today();if(!set.has(d))d=addDays(d,-1);let n=0;while(set.has(d)){n++;d=addDays(d,-1)}return n}
+const due=()=>Object.keys(S.cards).filter(k=>WBY[k]&&S.cards[k].due<=today());
+
+// views
+function vToday(){
+  const it=nextItem();const st=streak();const dn=due().length;
+  const wk=it?(it.l?it.l.w:it.w):WKS[WKS.length-1];
+  const path=ITEMS.filter(i=>(i.l?i.l.w:i.w)===wk).map(i=>`<a href="${href(i)}" class="${S.done[i.k]?'d':''} ${it&&it.k===i.k?'c':''} ${i.w?'t':''}" aria-label="${i.l?'Урок '+i.l.n:'Тест недели'}">${i.l?i.l.n:'✓'}</a>`).join('');
+  let hero;
+  if(it&&it.l){const l=it.l;hero=`<div class="k">Неделя ${l.w} · урок ${l.n} из 130 · ≈ 40 минут</div><h1>${l.lv}</h1><p>${l.ru}. Фразы, грамматика, 10 слов, рассказ и тест.</p>`}
+  else if(it){hero=`<div class="k">Неделя ${it.w} · суббота</div><h1>Тест недели</h1><p>Проверьте всё, что прошли за неделю ${it.w}: ${WEEKS[it.w-1][1].toLowerCase()}.</p>`}
+  else hero=`<div class="k">Готово</div><h1>Lieliski!</h1><p>Вы прошли все опубликованные уроки. Напишите в чат проекта, и я добавлю следующие недели.</p>`;
+  app.innerHTML=`<section class="hero"><div class="wrap">${hero}<div class="path">${path}</div>${it?`<a class="btn w" href="${href(it)}">${S.done[it.k]?'Повторить':'Начать'}</a>`:''}</div></section>
+  <div class="wrap"><div class="stats"><div class="stat"><b>${st}</b><span>дней подряд</span></div><div class="stat"><b>${Object.keys(S.cards).length}</b><span>слов из 1300</span></div><div class="stat"><b>${Object.keys(S.done).filter(k=>k[0]==='L').length}</b><span>уроков из 130</span></div></div>
+  ${dn?`<a class="row" href="#review" style="margin-top:16px"><span class="n">${dn}</span><span class="m"><b>Повторить слова</b><span>Начните день с карточек — 5–10 минут</span></span><span class="s">→</span></a>`:''}
+  <h2>Уроки</h2><div class="list">${ITEMS.map(i=>{const d=S.done[i.k];return `<a class="row ${d?'d':''}" href="${href(i)}"><span class="n">${i.l?i.l.n:'T'}</span><span class="m"><b>${i.l?i.l.lv:'Тест недели '+i.w}</b><span>${i.l?i.l.ru:'Повторение уроков '+(i.w*5-4)+'–'+(i.w*5)}</span></span><span class="s">${d?d.s+'%':''}</span></a>`}).join('')}
+  ${WEEKS[WKS.length]?`<div class="row soon"><span class="n">${L.length+1}</span><span class="m"><b>Неделя ${WKS.length+1} · ${WEEKS[WKS.length][0]}</b><span>Добавлю следующим обновлением</span></span></div>`:''}</div>
+  <p class="sync" id="sync">${syncMsg}</p></div>`;
+}
+
+function vPlan(){
+  const avail=w=>L.some(l=>l.w===w);
+  app.innerHTML=`<div class="wrap"><h2>План на 26 недель</h2>
+  <p>Цель — уровень A2 через 6 месяцев при 30–60 минутах в день. 5 уроков в неделю по 10 слов дают около 1300 слов: первые ~1000 — самые частые, остальные — тематические.</p>
+  <h3>Принцип Парето: 20% усилий → 80% результата</h3>
+  <ul class="p">
+  <li><b>Частые слова важнее редких.</b> Первая тысяча самых частых слов покрывает большую часть повседневной речи, поэтому учим их первыми и повторяем карточками.</li>
+  <li><b>4 главных падежа.</b> Именительный, винительный (что?), местный (где?) и родительный (чей? из?) — основа почти любой фразы A2. Дательный сначала учим готовыми фразами: <i>man ir, man patīk</i>.</li>
+  <li><b>3 времени у 50 частых глаголов</b> — настоящее, прошедшее и будущее. Редкие формы откладываем.</li>
+  <li><b>Готовые фразы-шаблоны вместо правил:</b> <i>Man ir…, Man patīk…, Man vajag…, Es gribētu…</i></li>
+  <li><b>Каждый день понемногу.</b> 10 минут повторения ежедневно дают больше, чем час раз в неделю.</li></ul>
+  <h3>Один учебный день</h3>
+  <div class="bars">${[['Повторение слов','5–10 мин',20],['Фразы и диалог','5–10 мин',20],['Грамматика','10–15 мин',30],['10 новых слов','10 мин',22],['Рассказ','5–10 мин',20],['Тест','5 мин',12]].map(b=>`<div><span>${b[0]}</span><i style="width:${b[2]*3}%">${b[1]}</i></div>`).join('')}</div>
+  <p><b>Неделя:</b> пн–пт — уроки; сб — тест недели и аудио Laipa; вс — отдых или лёгкое слушание (латышские песни, подкасты, сериалы с субтитрами).</p>
+  ${MONTHS.map(m=>`<div class="mon"><h3>${m[0]} <span>${m[1]}</span></h3>${m[2].map(w=>{const x=WEEKS[w-1];return `<div class="wk ${avail(w)?'av':''}"><span class="n">${w}</span><div><b>${x[0]} · ${x[1]}</b><span>Грамматика: ${x[2]}</span><span>Сможете: ${x[3]}</span>${avail(w)?`<em>Уроки ${w*5-4}–${w*5} готовы</em>`:''}</div></div>`}).join('')}</div>`).join('')}
+  <h3>Контрольные точки</h3>
+  <ul class="p"><li><b>Неделя 8</b> — уверенный A1: знакомство, покупки, город, настоящее время.</li><li><b>Неделя 13</b> — рассказываете о прошлом, понимаете простые объявления.</li><li><b>Неделя 22</b> — просите, советуете, пишете короткие сообщения.</li><li><b>Неделя 26</b> — пробный тест A2: чтение, аудирование, письмо, разговор.</li></ul>
+  <h3>Материалы</h3>
+  <ul class="p">
+  <li><a href="https://maciunmacies.valoda.lv/16-un-vairak">Laipa A1 — аудио к учебнику</a>. Слушайте в выходные: темы недель 1–8 примерно совпадают с первой половиной учебника.</li>
+  <li><a href="https://www.zvaigzne.lv/pielikumi-samolatval">Самоучитель Д. Эзерини — аудио</a>. Удобно для тренировки произношения: слушайте и повторяйте.</li>
+  <li><a href="https://tezaurs.lv">Tēzaurs.lv</a> — большой словарь латышского языка, все формы слов.</li>
+  <li><a href="https://www.visc.gov.lv">VISC</a> — центр, который проводит государственный экзамен по языку (A2 и выше).</li></ul>
+  <p class="sync">Озвучка — голос вашего телефона: нажмите на значок динамика рядом со словом, фразой или рассказом.</p></div>`;
+}
+
+function vReview(){
+  const q=shuf(due());let i=0,shown=false;
+  const learned=Object.keys(S.cards).filter(k=>WBY[k]);
+  const draw=()=>{
+    let card;
+    if(!learned.length)card=`<div class="fc"><div class="lv">Пока пусто</div><p>Слова попадают сюда после каждого урока. Пройдите первый урок — и завтра они будут ждать вас здесь.</p><a class="btn" href="#today">К уроку</a></div>`;
+    else if(i>=q.length)card=`<div class="fc"><div class="lv">${q.length?'Готово на сегодня!':'Сегодня повторять нечего'}</div><p>Следующие карточки появятся по графику: слово возвращается через 1, 2, 4, 8, 16 и 32 дня.</p>${learned.length>=4?'<button class="btn" id="wq">Квиз по выученным словам</button>':''}</div>`;
+    else{const w=WBY[q[i]];card=`<p class="sync">Карточка ${i+1} из ${q.length}</p><div class="fc"><div class="lv">${esc(w.lv)}</div><div class="tr" style="color:var(--mut)">${trs(w.lv)}</div><p>${sp(w.lv)}</p>${shown?`<div class="ru"><b>${esc(w.ru)}</b></div><p>${esc(w.ex)}<br><span style="color:var(--mut)">${esc(w.exr)}</span></p>`:''}</div>
+      ${shown?`<div class="foot"><button class="btn g" id="no">Не помню</button><button class="btn" id="yes">Помню</button></div>`:`<button class="btn full" id="show">Показать перевод</button>`}`}
+    app.innerHTML=`<div class="wrap"><h2>Повторение</h2>${card}<h3>Мои слова (${learned.length})</h3><input class="search" id="ws" placeholder="Поиск по-латышски или по-русски" type="search"><div id="wl"></div><h3>Перенос прогресса</h3><p style="color:var(--mut);font-size:14px">Скопируйте код и вставьте его на другом устройстве.</p><button class="btn g full" id="exp">Скопировать код прогресса</button><textarea id="imp" rows="3" style="width:100%;margin-top:10px;font:inherit;font-size:16px;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)" placeholder="Вставьте код сюда"></textarea><button class="btn full" id="impb" style="margin-top:8px">Загрузить прогресс</button></div>`;
+    const wl=$('#wl'),ws=$('#ws');
+    $('#exp').onclick=async()=>{const c='LV1:'+btoa(unescape(encodeURIComponent(JSON.stringify(S))));try{await navigator.clipboard.writeText(c);toast('Код скопирован')}catch(e){$('#imp').value=c;$('#imp').select();toast('Скопируйте код из поля ниже')}};
+    $('#impb').onclick=()=>{try{const v=$('#imp').value.trim();const x=JSON.parse(decodeURIComponent(escape(atob(v.replace(/^LV1:/,'')))));if(!x||!x.done)throw 0;S=Object.assign(blank(),x);save();toast('Прогресс загружен');route()}catch(e){toast('Код не подходит')}};
+    const list=f=>{wl.innerHTML=learned.map(k=>WBY[k]).filter(w=>!f||(w.lv+' '+w.ru).toLowerCase().includes(f)).map(w=>`<div class="ph"><div class="t"><div class="lv">${esc(w.lv)}</div><div class="ru">${esc(w.ru)}</div></div>${sp(w.lv)}</div>`).join('')};
+    list('');ws.oninput=()=>list(ws.value.trim().toLowerCase());
+    $('#show')&&($('#show').onclick=()=>{shown=true;draw()});
+    $('#yes')&&($('#yes').onclick=()=>{const c=S.cards[q[i]];c.b=Math.min((c.b||0)+1,5);c.due=addDays(today(),[1,2,4,8,16,32][c.b]);mark();save();i++;shown=false;draw()});
+    $('#no')&&($('#no').onclick=()=>{const c=S.cards[q[i]];c.b=0;c.due=addDays(today(),1);q.push(q[i]);save();i++;shown=false;draw()});
+    $('#wq')&&($('#wq').onclick=()=>{const ws=shuf(learned).slice(0,12).map(k=>WBY[k]);const pool=learned.map(k=>WBY[k]);const qs=[qMatch(ws.slice(0,5)),...ws.slice(5,9).map(w=>qLv(w,pool)),...ws.slice(9,12).map(w=>qType(w))];quiz('Слова',qs,p=>{mark();save();return `<a class="btn" href="#today">На главную</a>`})});
+  };
+  draw();
+}
+function mark(){const t=today();if(!S.days.includes(t))S.days.push(t)}
+
+let step=0,curL=0;
+const STEPS=['Фразы','Грамматика','Слова','Рассказ','Тест'];
+function vLesson(n){
+  const l=L.find(x=>x.n===n);if(!l)return vToday();
+  if(curL!==n){curL=n;step=0}
+  const sec=[secPhr,secGram,secWords,secStory,secTest][step](l);
+  app.innerHTML=`<div class="wrap"><div class="lhead"><a href="#today" aria-label="Назад">‹</a><div><small>Неделя ${l.w} · урок ${l.n}</small><h2>${l.lv}</h2></div></div>
+  <div class="chips">${STEPS.map((s,i)=>`<button class="chip ${i===step?'on':''} ${i<step?'d':''}" data-st="${i}">${i+1}. ${s}</button>`).join('')}</div>
+  <div id="sec">${sec}</div>
+  ${step<4?`<div class="foot">${step>0?'<button class="btn g" data-st="'+(step-1)+'">Назад</button>':''}<button class="btn" data-st="${step+1}">Дальше: ${STEPS[step+1]}</button></div>`:''}</div>`;
+  app.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{step=+b.dataset.st;vLesson(n);scrollTo(0,0)});
+  bindEx();bindStory();
+  const hr=$('#hr');hr&&(hr.onclick=()=>{$('.dl').classList.toggle('hide-ru');hr.textContent=$('.dl').classList.contains('hide-ru')?'Показать перевод':'Скрыть перевод'});
+  const st=$('#startq');st&&(st.onclick=()=>quiz(l.lv,lessonQs(l),p=>finishLesson(l,p)));
+}
+function secPhr(l){
+  const sp1=l.dlg[0][0];
+  return `<h3>Фразы на каждый день</h3>${l.phr.map(p=>`<div class="ph"><div class="t"><div class="lv">${p[0]}</div><div class="ru">${p[1]}</div></div>${sp(p[0])}</div>`).join('')}
+  <h3 style="display:flex;justify-content:space-between;align-items:center;gap:8px">Диалог <button class="chip" id="hr">Скрыть перевод</button></h3>
+  <div class="dl">${l.dlg.map(d=>`<div class="bub ${d[0]===sp1?'':'r'}"><div class="who">${d[0]}</div><div class="x"><div style="flex:1"><div>${d[1]}</div><div class="r2">${d[2]}</div></div>${sp(d[1])}</div></div>`).join('')}</div>
+  <p>${sp(l.dlg.map(d=>d[1]).join(' '))} <span style="color:var(--mut);font-size:14px">Послушать весь диалог. Скройте перевод и попробуйте сыграть обе роли вслух.</span></p>
+  <div class="note">${l.note}</div>`;
+}
+function secGram(l){
+  return `<h3>${l.gram.t}</h3>${l.gram.h}<h3>Упражнения</h3>${l.gram.ex.map((e,i)=>`<div class="ex" data-ex><div class="q">${i+1}. ${e[0]}</div><div class="o">${shuf(e[1].map((o,j)=>`<button class="opt" data-c="${j===0?1:0}">${o}</button>`)).join('')}</div></div>`).join('')}`;
+}
+function bindEx(){app.querySelectorAll('[data-ex]').forEach(ex=>ex.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(ex.dataset.done)return;if(b.dataset.c==='1'){b.classList.add('ok');ex.dataset.done=1;ex.querySelectorAll('.opt').forEach(x=>x.disabled=x!==b)}else b.classList.add('bad')}))}
+function secWords(l){
+  return `<h3>10 новых слов</h3><p style="color:var(--mut);font-size:14px">Транскрипция примерная. Ударение — на первый слог, «:» — долгий звук.</p>${l.words.map(w=>`<div class="wc"><div class="h"><div><div class="lv">${w[0]}</div><div class="tr">${trs(w[0])}</div></div><span style="flex:1"></span>${sp(first(w[0]))}</div><div class="ru">${w[1]}</div><div class="e">${w[2]}<i>${w[3]}</i></div>${w[4]?`<div class="nt">${w[4]}</div>`:''}</div>`).join('')}`;
+}
+function secStory(l){
+  return `<h3>${l.story.t}</h3><p style="color:var(--mut);font-size:14px">Сначала прочитайте сами. Нажмите на предложение, чтобы увидеть перевод.</p>
+  <p>${sp(l.story.s.map(s=>s[0]).join(' '))} <button class="chip" id="allru">Показать весь перевод</button></p>
+  <div class="st">${l.story.s.map((s,i)=>`<span class="s" data-i="${i}">${s[0]}</span> <span class="rt" hidden>${s[1]}</span>`).join('')}</div>`;
+}
+function bindStory(){
+  app.querySelectorAll('.st .s').forEach(s=>s.onclick=()=>{const r=s.nextElementSibling;r.hidden=!r.hidden});
+  const a=$('#allru');a&&(a.onclick=()=>{const rs=app.querySelectorAll('.st .rt');const h=[...rs].some(r=>r.hidden);rs.forEach(r=>r.hidden=!h);a.textContent=h?'Скрыть перевод':'Показать весь перевод'});
+}
+function secTest(l){
+  const d=S.done['L'+l.n];
+  return `<div class="res" style="padding:24px 0"><h3>Тест по уроку</h3><p>13–15 заданий: пары слов, выбор перевода, аудирование, сборка фразы, грамматика и ввод слова. Ошибки вернутся в конце теста.</p>${d?`<p>Лучший результат: <b>${d.s}%</b></p>`:''}<button class="btn full" id="startq">${d?'Пройти ещё раз':'Начать тест'}</button></div>`;
+}
+
+// question builders
+const pool=()=>W;
+function qLv(w,pl){const o=shuf(pl.filter(x=>x.lv!==w.lv&&x.ru!==w.ru)).slice(0,3).map(x=>x.lv);return{t:'mc',k:'Выберите перевод',q:`Как сказать «${w.ru}»?`,o:shuf([w.lv,...o]),a:w.lv,say:first(w.lv)}}
+function qRu(w,pl){const o=shuf(pl.filter(x=>x.lv!==w.lv&&x.ru!==w.ru)).slice(0,3).map(x=>x.ru);return{t:'mc',k:'Что это значит?',q:`«${w.lv}»`,o:shuf([w.ru,...o]),a:w.ru,say:first(w.lv)}}
+function qListen(w,pl){const o=shuf(pl.filter(x=>x.lv!==w.lv&&x.ru!==w.ru)).slice(0,3).map(x=>x.ru);return{t:'mc',k:'Послушайте и выберите перевод',q:'',listen:first(w.lv),o:shuf([w.ru,...o]),a:w.ru,show:first(w.lv)+' — '+w.ru}}
+const canSay=()=>!!(tts||lvVoice());
+function qGram(e){return{t:'mc',k:'Грамматика',q:e[0],o:shuf(e[1]),a:e[1][0]}}
+function qBuild(b,ws){const toks=b[1].replace(/[.,!?«»]/g,'').split(' ');const low=toks.map(t=>t.toLowerCase());const ex=shuf(ws.map(w=>first(w[0]||w.lv)).filter(x=>!x.includes(' ')&&!low.includes(x.toLowerCase()))).slice(0,3);return{t:'build',k:'Соберите фразу',q:b[0],toks:shuf([...toks,...ex]),a:b[1],say:b[1]}}
+function qType(w){return{t:'type',k:'Напишите по-латышски',q:`«${w.ru}»`,a:first(w.lv),say:first(w.lv)}}
+function qMatch(ws){return{t:'match',k:'Соедините пары',q:'Нажмите на слово и его перевод',pairs:ws.map(w=>[first(w.lv),w.ru])}}
+const wobj=(l)=>W.filter(w=>w.n===l.n);
+function lessonQs(l){
+  const ws=shuf(wobj(l)),pl=W.filter(w=>w.n<=l.n);
+  return [qMatch(shuf(ws).slice(0,5)),...shuf([...ws.slice(0,3).map(w=>qLv(w,pl)),...ws.slice(3,5).map(w=>qRu(w,pl)),...shuf(l.gram.ex).slice(0,2).map(qGram),...l.build.map(b=>qBuild(b,l.words)),...ws.slice(5,7).map(qType),...(canSay()?ws.slice(7,9).map(w=>qListen(w,pl)):[])])];
+}
+function weekQs(w){
+  const ls=L.filter(l=>l.w===w),ws=shuf(W.filter(x=>ls.some(l=>l.n===x.n))),pl=W.filter(x=>x.n<=ls[ls.length-1].n);
+  return [qMatch(ws.slice(0,5)),...shuf([...ws.slice(5,9).map(x=>qLv(x,pl)),...ws.slice(9,12).map(x=>qRu(x,pl)),...ls.map(l=>qGram(shuf(l.gram.ex)[0])),...ls.map(l=>qBuild(shuf(l.build)[0],l.words)),...ws.slice(12,15).map(qType)]),qMatch(ws.slice(15,20))];
+}
+const norm=s=>s.toLowerCase().replace(/[.,!?«»—:;"]/g,'').replace(/\s+/g,' ').trim();
+const deacc=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'');
+
+function quiz(title,qs,onEnd){
+  const total=qs.length;const queue=qs.map(q=>({...q}));let pos=0,right=0,answered=0;
+  const box=document.createElement('div');box.className='qz';document.body.append(box);document.body.style.overflow='hidden';
+  const close=()=>{box.remove();document.body.style.overflow=''};
+  function show(){
+    if(pos>=queue.length)return end();
+    const q=queue[pos];let get=()=>null,ready=()=>false;
+    box.innerHTML=`<div class="bar"><button aria-label="Закрыть" id="qx">✕</button><div class="pg"><i style="width:${answered/total*100}%"></i></div></div><div class="body"><div class="kind">${q.retry?'Ещё раз · ':''}${q.k}</div><div class="qq">${esc(q.q)}</div><div id="qa"></div></div><div class="qf" id="qf"><button class="btn" id="qc" disabled>Проверить</button></div>`;
+    box.querySelector('#qx').onclick=close;
+    const qa=box.querySelector('#qa'),qc=box.querySelector('#qc');
+    const upd=()=>qc.disabled=!ready();
+    if(q.t==='mc'){
+      let sel=null;qa.innerHTML=(q.listen?`<p><button class="btn g" data-say="${esc(q.listen)}">${SPK} Послушать ещё раз</button></p>`:'')+`<div class="ops">${q.o.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join('')}</div>`;
+      qa.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{qa.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');sel=q.o[b.dataset.i];upd()});
+      if(q.listen)say(q.listen);
+      ready=()=>sel!==null;get=()=>({ok:sel===q.a,txt:q.show||q.a});
+    }else if(q.t==='build'){
+      const used=[];qa.innerHTML=`<div class="ans" id="an"></div><div class="bank">${q.toks.map((t,i)=>`<button class="tok" data-i="${i}">${esc(t)}</button>`).join('')}</div>`;
+      const an=qa.querySelector('#an');
+      const ren=()=>{an.innerHTML=used.map((i,j)=>`<button class="tok" data-j="${j}">${esc(q.toks[i])}</button>`).join('');qa.querySelectorAll('.bank .tok').forEach(b=>b.classList.toggle('u',used.includes(+b.dataset.i)));an.querySelectorAll('.tok').forEach(b=>b.onclick=()=>{used.splice(+b.dataset.j,1);ren()});upd()};
+      qa.querySelectorAll('.bank .tok').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(!used.includes(i)){used.push(i);ren()}});
+      ready=()=>used.length>0;get=()=>({ok:norm(used.map(i=>q.toks[i]).join(' '))===norm(q.a),txt:q.a});
+    }else if(q.t==='type'){
+      qa.innerHTML=`<input id="ti" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Введите слово" lang="lv"><div class="kb">${'āčēģīķļņšūž'.split('').map(c=>`<button data-k="${c}">${c}</button>`).join('')}</div>`;
+      const ti=qa.querySelector('#ti');ti.oninput=upd;
+      qa.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{const s=ti.selectionStart??ti.value.length;ti.value=ti.value.slice(0,s)+b.dataset.k+ti.value.slice(ti.selectionEnd??s);ti.focus();ti.setSelectionRange(s+1,s+1);upd()});
+      ti.onkeydown=e=>{if(e.key==='Enter'&&!qc.disabled)qc.click()};
+      ready=()=>ti.value.trim().length>0;
+      get=()=>{const v=norm(ti.value),a=norm(q.a);if(v===a)return{ok:true,txt:q.a};if(deacc(v)===deacc(a))return{ok:true,txt:q.a,warn:'Почти! Обратите внимание на диакритику:'};return{ok:false,txt:q.a}};
+    }else if(q.t==='match'){
+      let mist=0,left=null,doneN=0;const L2=shuf(q.pairs.map((p,i)=>[p[0],i])),R2=shuf(q.pairs.map((p,i)=>[p[1],i]));
+      qa.innerHTML=`<div class="mt"><div class="col">${L2.map(x=>`<button class="opt" data-s="l" data-i="${x[1]}">${esc(x[0])}</button>`).join('')}</div><div class="col">${R2.map(x=>`<button class="opt" data-s="r" data-i="${x[1]}">${esc(x[0])}</button>`).join('')}</div></div>`;
+      qa.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+        if(b.classList.contains('done'))return;
+        if(b.dataset.s==='l'){qa.querySelectorAll('[data-s=l]').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');left=b;say(b.textContent);return}
+        if(!left)return;
+        if(left.dataset.i===b.dataset.i){[left,b].forEach(x=>{x.classList.remove('sel');x.classList.add('done');x.disabled=true});left=null;doneN++;upd()}
+        else{mist++;b.classList.add('bad');setTimeout(()=>b.classList.remove('bad'),500)}
+      });
+      ready=()=>doneN===q.pairs.length;get=()=>({ok:mist<=1,txt:mist<=1?'':'Ошибок: '+mist+'. Пары вернутся в конце.'});
+    }
+    qc.onclick=()=>{
+      const r=get();const qf=box.querySelector('#qf');
+      if(!q.retry){answered++;if(r.ok)right++}
+      if(!r.ok&&!q.retry)queue.push({...q,retry:true});
+      qa.querySelectorAll('button,input').forEach(x=>x.disabled=true);
+      qf.className='qf '+(r.ok?'ok':'bad');
+      const msg=r.ok?(r.warn?`${r.warn}<small>${esc(r.txt)}</small>`:'Верно!'+(q.t==='build'||q.t==='type'?`<small>${esc(r.txt)}</small>`:'')):(q.t==='match'?`Почти<small>${esc(r.txt)}</small>`:`Правильный ответ:<small>${esc(r.txt)}</small>`);
+      qf.innerHTML=`<div class="msg">${msg}</div><button class="btn" id="qn">Дальше</button>`;
+      box.querySelector('.pg i').style.width=answered/total*100+'%';
+      if(q.say&&(q.t==='build'||q.t==='type'||r.ok))say(q.say);
+      box.querySelector('#qn').onclick=()=>{pos++;show()};box.querySelector('#qn').focus();
+    };
+  }
+  function end(){
+    const p=Math.round(right/total*100);
+    const extra=onEnd(p);
+    box.innerHTML=`<div class="body"><div class="res"><div class="big">${p}%</div><h2>${p>=80?'Lieliski!':p>=50?'Labi!':'Ничего страшного!'}</h2><p>${right} из ${total} с первой попытки${p<80?'. Повторите слова и грамматику, а потом пройдите тест ещё раз.':'.'}</p><div class="list">${extra}</div></div></div>`;
+    box.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
+    box.querySelectorAll('[data-again]').forEach(a=>a.onclick=()=>{close();quiz(title,qs,onEnd)});
+  }
+  show();
+}
+function finishLesson(l,p){
+  const k='L'+l.n;const prev=S.done[k];S.done[k]={s:Math.max(p,prev?prev.s:0),d:today()};
+  l.words.forEach(w=>{if(!S.cards[w[0]])S.cards[w[0]]={b:0,due:addDays(today(),1)}});
+  mark();save();
+  const nx=nextItem();
+  return `${nx?`<a class="btn full" href="${href(nx)}">Дальше: ${nx.l?nx.l.lv:'тест недели'}</a>`:''}<a class="btn g full" href="#today">На главную</a><button class="btn g full" data-again>Пройти ещё раз</button>`;
+}
+function vWeek(w){
+  if(!L.some(l=>l.w===w))return vToday();
+  app.innerHTML=`<div class="wrap"><div class="lhead"><a href="#today" aria-label="Назад">‹</a><div><small>Неделя ${w}</small><h2>Тест недели</h2></div></div><p>Около 20 заданий по урокам ${w*5-4}–${w*5}: слова, грамматика и фразы. Лучше проходить в субботу, после аудио Laipa.</p>${S.done['T'+w]?`<p>Лучший результат: <b>${S.done['T'+w].s}%</b></p>`:''}<button class="btn full" id="wt">Начать</button></div>`;
+  $('#wt').onclick=()=>quiz('Неделя '+w,weekQs(w),p=>{const k='T'+w,pr=S.done[k];S.done[k]={s:Math.max(p,pr?pr.s:0),d:today()};mark();save();return `<a class="btn full" href="#today">На главную</a><button class="btn g full" data-again>Пройти ещё раз</button>`});
+}
+
+function route(){
+  const h=location.hash.slice(1)||'today';let m;
+  document.querySelector('.qz')?.remove();document.body.style.overflow='';
+  if(h==='plan')vPlan();else if(h==='review')vReview();
+  else if(m=h.match(/^lesson-(\d+)$/))vLesson(+m[1]);
+  else if(m=h.match(/^week-(\d+)-test$/))vWeek(+m[1]);
+  else vToday();
+  const r=h.startsWith('lesson')||h.startsWith('week')?'today':h;
+  document.querySelectorAll('nav.tab a').forEach(a=>a.classList.toggle('on',a.dataset.r===r));
+}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+addEventListener('hashchange',()=>{route();scrollTo(0,0)});
+route();
+}
+</script>
+</body>
+</html>
