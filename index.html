@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-audio="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -244,9 +244,16 @@ function upSync(){const e=$('#sync');if(e)e.textContent=syncMsg}
 let tts=null;try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{}}catch(e){}
 (async()=>{try{if(window.claude?.use)tts=await claude.use('tts')}catch(e){}})();
 function lvVoice(){try{return speechSynthesis.getVoices().find(v=>/^lv/i.test(v.lang))}catch(e){return null}}
+const AUD=document.documentElement.dataset.audio==='1';
+function hk(t){let h=2166136261;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(36)}
+let cur=null;
+function fileSay(t,fb){try{if(cur){cur.pause()}const a=new Audio('audio/'+hk(t)+'.mp3');cur=a;a.onerror=fb;const p=a.play();if(p&&p.catch)p.catch(e=>{if(e&&e.name!=='AbortError')fb()});return true}catch(e){return false}}
 function devSay(t){const v=lvVoice();if(!v)return false;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.voice=v;u.lang=v.lang;u.rate=.85;speechSynthesis.speak(u);return true}catch(e){return false}}
 async function say(t){
+  if(AUD){fileSay(t,()=>{if(!devSay(t))sayTts(t)});return}
   if(devSay(t))return;
+  sayTts(t)}
+async function sayTts(t){
   if(tts){try{await tts.speak(t,{language:'lv',rate:.85});return}catch(e){if(e&&e.code==='viewer_stopped')return}}
   toast('На этом телефоне нет латышского голоса. На Android: Настройки → Синтез речи → Google → установить латышский.');
 }
@@ -312,9 +319,9 @@ function vReview(){
     else if(i>=q.length)card=`<div class="fc"><div class="lv">${q.length?'Готово на сегодня!':'Сегодня повторять нечего'}</div><p>Следующие карточки появятся по графику: слово возвращается через 1, 2, 4, 8, 16 и 32 дня.</p>${learned.length>=4?'<button class="btn" id="wq">Квиз по выученным словам</button>':''}</div>`;
     else{const w=WBY[q[i]];card=`<p class="sync">Карточка ${i+1} из ${q.length}</p><div class="fc"><div class="lv">${esc(w.lv)}</div><div class="tr" style="color:var(--mut)">${trs(w.lv)}</div><p>${sp(w.lv)}</p>${shown?`<div class="ru"><b>${esc(w.ru)}</b></div><p>${esc(w.ex)}<br><span style="color:var(--mut)">${esc(w.exr)}</span></p>`:''}</div>
       ${shown?`<div class="foot"><button class="btn g" id="no">Не помню</button><button class="btn" id="yes">Помню</button></div>`:`<button class="btn full" id="show">Показать перевод</button>`}`}
-    app.innerHTML=`<div class="wrap"><h2>Повторение</h2>${card}<h3>Мои слова (${learned.length})</h3><input class="search" id="ws" placeholder="Поиск по-латышски или по-русски" type="search"><div id="wl"></div><h3>Перенос прогресса</h3><p style="color:var(--mut);font-size:14px">Скопируйте код и вставьте его на другом устройстве.</p><button class="btn g full" id="exp">Скопировать код прогресса</button><textarea id="imp" rows="3" style="width:100%;margin-top:10px;font:inherit;font-size:16px;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)" placeholder="Вставьте код сюда"></textarea><button class="btn full" id="impb" style="margin-top:8px">Загрузить прогресс</button></div>`;
+    app.innerHTML=`<div class="wrap"><h2>Повторение</h2>${card}<h3>Мои слова (${learned.length})</h3><input class="search" id="ws" placeholder="Поиск по-латышски или по-русски" type="search"><div id="wl"></div><h3>Перенос прогресса</h3><p style="color:var(--mut);font-size:14px">Скопируйте код и вставьте его в этом же разделе на другом устройстве или в приложении на телефоне.</p><button class="btn g full" id="exp">Скопировать код прогресса</button><textarea id="imp" rows="3" style="width:100%;margin-top:10px;font:inherit;font-size:16px;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)" placeholder="Вставьте код сюда"></textarea><button class="btn full" id="impb" style="margin-top:8px">Загрузить прогресс</button></div>`;
     const wl=$('#wl'),ws=$('#ws');
-    $('#exp').onclick=async()=>{const c='LV1:'+btoa(unescape(encodeURIComponent(JSON.stringify(S))));try{await navigator.clipboard.writeText(c);toast('Код скопирован')}catch(e){$('#imp').value=c;$('#imp').select();toast('Скопируйте код из поля ниже')}};
+    $('#exp').onclick=async()=>{const c='LV1:'+btoa(unescape(encodeURIComponent(JSON.stringify(S))));$('#imp').value=c;try{await navigator.clipboard.writeText(c);toast('Код скопирован')}catch(e){$('#imp').select();toast('Скопируйте код из поля ниже')}};
     $('#impb').onclick=()=>{try{const v=$('#imp').value.trim();const x=JSON.parse(decodeURIComponent(escape(atob(v.replace(/^LV1:/,'')))));if(!x||!x.done)throw 0;S=Object.assign(blank(),x);save();toast('Прогресс загружен');route()}catch(e){toast('Код не подходит')}};
     const list=f=>{wl.innerHTML=learned.map(k=>WBY[k]).filter(w=>!f||(w.lv+' '+w.ru).toLowerCase().includes(f)).map(w=>`<div class="ph"><div class="t"><div class="lv">${esc(w.lv)}</div><div class="ru">${esc(w.ru)}</div></div>${sp(w.lv)}</div>`).join('')};
     list('');ws.oninput=()=>list(ws.value.trim().toLowerCase());
